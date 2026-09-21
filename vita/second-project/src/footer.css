@@ -1,0 +1,52 @@
+#Footer {
+    background-color: #f5f7fa;
+}
+#Footer2 {
+    width: 50%;
+    padding-bottom: 20px;
+}
+#getdemo {
+    display: flex;
+    align-items: center;
+}
+#contentFooter {
+    background-color: #263238;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: grid;
+    grid-template-columns: 40% 20% 20% 20%;
+}
+#input {
+    background-color: #515b62;
+    border-radius: 10px;
+    display:flex;
+    padding: 10px;
+    width: 100%;
+    justify-content: space-between;
+}
+#input2 {
+    background-color: rgba(0,0,0,0);
+    border:0;
+    width: 90%;
+}
+#firstColumn {
+    display: grid;
+
+}
+.column {
+    color: white;
+}
+h3 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+#socialMedia {
+    display: flex;
+    justify-content: space-between;
+    width: 15%;
+}
+h1 {
+    line-height: 50px;
+}

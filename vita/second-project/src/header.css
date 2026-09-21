@@ -1,0 +1,14 @@
+#header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  background-color: #f5f7fa;
+}
+
+.reglogin {
+  display: flex;
+  width: 20%;
+  justify-content: space-around;
+}

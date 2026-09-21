@@ -1,0 +1,9 @@
+#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: #f5f7fa;
+}
